@@ -1,0 +1,21 @@
+# Akbar Anung Yudha Saputra
+
+> Full-stack engineer with 7+ years building production apps across SaaS, logistics, fintech, and Web3.
+
+Home: https://akbarsaputrait.pages.dev/
+
+## Work
+
+- [Sela](https://sela.akbarsaputrait.tech): A calm reminder app for Mac, designed with ADHD in mind.
+- [RozoAI](https://rozo.ai/): Built and published @rozoai/intent-pay, a cross-chain payment bridge, and merchant payment features.
+- [SimpliDOTS](https://simplidots.com/): Built Sales Management Hub notifications and contributed to backend microservice APIs.
+- [SURGE](https://surge.co.id/): Led Kelola's cross-functional team, built stock synchronization and an embeddable payment checkout.
+- [Keeppack](https://keeppack.id/): Co-built order-fulfillment SaaS with staff and client portals.
+- [ARK DeFAI](https://arkdefai.com/): Built a responsive landing page and dashboard UI.
+- [Ngememoize](https://ngememoize.vercel.app/): Designed and published an open-source Angular library for function memoization.
+
+## Contact
+
+- Email: akbarsaputrait@outlook.com
+- GitHub: https://github.com/akbarsaputrait
+- LinkedIn: https://linkedin.com/in/akbarsaputrait

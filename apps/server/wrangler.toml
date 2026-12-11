@@ -1,0 +1,14 @@
+name = "api"
+compatibility_date = "2025-04-12"
+compatibility_flags = ["nodejs_compat"]
+main = "./src/index.ts"
+
+[vars]
+CORS_ORIGIN = "http://localhost:5173"
+
+[dev]
+port = 3000
+local_protocol = "http"
+
+[env.production.vars]
+CORS_ORIGIN = "https://akbarsaputrait.pages.dev"

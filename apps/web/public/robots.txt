@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://akbarsaputrait.pages.dev/sitemap.xml

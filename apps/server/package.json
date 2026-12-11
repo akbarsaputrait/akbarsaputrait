@@ -1,0 +1,27 @@
+{
+	"name": "server",
+	"main": "src/index.ts",
+	"type": "module",
+	"scripts": {
+		"build": "tsc && tsc-alias",
+		"check-types": "tsc --noEmit",
+		"compile": "bun build --compile --minify --sourcemap --bytecode ./src/index.ts",
+		"dev": "bun run --hot src/index.ts",
+		"start": "bun run dist/index.js",
+		"preview": "wrangler dev",
+		"deploy": "wrangler deploy --minify --env production",
+		"clear": "rm -rf .wrangler .turbo node_modules dist"
+	},
+	"dependencies": {
+		"@trpc/server": "^11.22.1",
+		"dotenv": "^16.6.1",
+		"elysia": "^1.4.30",
+		"@elysiajs/cors": "^1.4.2"
+	},
+	"devDependencies": {
+		"@types/bun": "^1.4.4",
+		"tsc-alias": "^1.9.10",
+		"typescript": "^5.9.3",
+		"wrangler": "^4.156.1"
+	}
+}
