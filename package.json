@@ -1,34 +1,32 @@
 {
-  "name": "akbarsaputrait",
-  "version": "0.0.0",
-  "scripts": {
-    "dev": "vite",
-    "build": "vue-tsc --noEmit && vite build",
-    "serve": "vite preview",
-    "inlined-build": "vite build --config vite.config.inlined.ts",
-    "inlined-preview": "vite build --config vite.config.inlined.ts && start ./dist/index.html"
-  },
-  "dependencies": {
-    "vue": "^3.0.5"
-  },
-  "devDependencies": {
-    "@typescript-eslint/eslint-plugin": "^4.22.0",
-    "@typescript-eslint/parser": "^4.22.0",
-    "@vitejs/plugin-vue": "^1.2.1",
-    "@vue/compiler-sfc": "^3.0.5",
-    "@vue/eslint-config-typescript": "^7.0.0",
-    "autoprefixer": "^10.2.5",
-    "eslint": "^7.25.0",
-    "eslint-config-prettier": "^8.3.0",
-    "eslint-plugin-vue": "^7.9.0",
-    "postcss": "^8.2.9",
-    "postcss-preset-env": "^6.7.0",
-    "prettier": "^2.2.1",
-    "sass": "^1.32.12",
-    "tailwindcss": "^2.1.1",
-    "typescript": "^4.2.4",
-    "vite": "^2.1.5",
-    "vite-plugin-singlefile": "^0.5.1",
-    "vue-tsc": "^0.0.15"
-  }
+	"name": "personal-web",
+	"private": true,
+	"workspaces": ["apps/*"],
+	"scripts": {
+		"dev": "turbo dev",
+		"build": "turbo build",
+		"check-types": "turbo check-types",
+		"dev:native": "turbo -F native dev",
+		"dev:web": "turbo -F web dev",
+		"dev:server": "turbo -F server dev",
+		"db:push": "turbo -F server db:push",
+		"db:studio": "turbo -F server db:studio",
+		"check": "biome check --write .",
+		"prepare": "if command -v husky >/dev/null 2>&1; then husky; fi",
+		"preview": "turbo preview",
+		"deploy": "turbo deploy",
+		"clear": "turbo clear && rm -rf .turbo node_modules"
+	},
+	"devDependencies": {
+		"turbo": "^2.11.10",
+		"@biomejs/biome": "^1.9.4",
+		"husky": "^9.1.7",
+		"lint-staged": "^15.5.2"
+	},
+	"lint-staged": {
+		"*.{js,ts,cjs,mjs,d.cts,d.mts,jsx,tsx,json,jsonc}": [
+			"biome check --write ."
+		]
+	},
+	"packageManager": "bun@1.3.7"
 }
